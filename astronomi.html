@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AstroExplorer - Jelajahi Alam Semesta</title>
+    <link rel="stylesheet" href="astronomi.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <div class="logo">AstroExplorer</div>
+            <ul class="nav-links">
+                <li><a href="#home">Beranda</a></li>
+                <li><a href="#planets">Planet</a></li>
+                <li><a href="#telescope">Teleskop</a></li>
+                <li><a href="#news">Berita</a></li>
+                <li><a href="#about">Tentang</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <h1>Jelajahi Keajaiban Alam Semesta</h1>
+        <p>Website astronomi interaktif untuk mempelajari planet, bintang, galaksi, dan fenomena luar angkasa lainnya.</p>
+        <a href="#planets" class="cta-button">Mulai Eksplorasi</a>
+    </section>
+
+    <!-- Planet Section -->
+    <section id="planets">
+        <h2 class="section-title">Sistem Tata Surya Kita</h2>
+        <div class="planets-container">
+            <div class="planet-card">
+                <div class="planet-icon mercury">☿</div>
+                <h3>Merkurius</h3>
+                <p>Planet terkecil dan terdekat dengan Matahari. Suhu permukaannya sangat ekstrem.</p>
+            </div>
+            <div class="planet-card">
+                <div class="planet-icon venus">♀</div>
+                <h3>Venus</h3>
+                <p>Planet terpanas dengan atmosfer tebal beracun. Sering disebut "bintang kejora".</p>
+            </div>
+            <div class="planet-card">
+                <div class="planet-icon earth">♁</div>
+                <h3>Bumi</h3>
+                <p>Planet biru kita, satu-satunya yang diketahui mendukung kehidupan.</p>
+            </div>
+            <div class="planet-card">
+                <div class="planet-icon mars">♂</div>
+                <h3>Mars</h3>
+                <p>Planet merah dengan gunung tertinggi dan ngarai terdalam di tata surya.</p>
+            </div>
+            <div class="planet-card">
+                <div class="planet-icon jupiter">♃</div>
+                <h3>Jupiter</h3>
+                <p>Planet terbesar dengan Bintik Merah Raksasa yang merupakan badai raksasa.</p>
+            </div>
+            <div class="planet-card">
+                <div class="planet-icon saturn">♄</div>
+                <h3>Saturnus</h3>
+                <p>Dikenal dengan cincinnya yang indah, terdiri dari es dan batuan.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Telescope Section -->
+<section id="telescope">
+    <h2 class="section-title">Teleskop Interaktif</h2>
+    <div class="telescope-section">
+        <p>Arahkan teleskop ke objek langit untuk mempelajarinya</p>
+        <div class="telescope-container">
+            <div class="telescope-view" id="telescopeView">
+                <div class="celestial-object" data-info="Bulan adalah satelit alami Bumi dengan diameter 3.474 km. Permukaannya dipenuhi kawah akibat tabrakan meteor selama miliaran tahun." data-image="moon">
+                    <img src="https://images.unsplash.com/photo-1522030299830-16b8d3d049fe?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Bulan">
+                    <span class="object-name">Bulan</span>
+                </div>
+                <div class="celestial-object" data-info="Nebula Orion adalah awan gas dan debu raksasa sejauh 1.344 tahun cahaya. Merupakan tempat pembentukan bintang baru dan salah satu nebula paling terang di langit malam." data-image="nebula">
+                    <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Nebula Orion">
+                    <span class="object-name">Nebula Orion</span>
+                </div>
+                <div class="celestial-object" data-info="Galaksi Andromeda adalah galaksi spiral terdekat dengan Bima Sakti, berjarak 2.5 juta tahun cahaya. Galaksi ini mengandung sekitar 1 triliun bintang." data-image="galaxy">
+                    <img src="https://wallpapers.com/images/hd/andromeda-galaxy-on-black-sky-6e4jd7vmmhdqtqaq.jpg" alt="Galaksi Andromeda">
+                    <span class="object-name">Galaksi Andromeda</span>
+                </div>
+                <div class="celestial-object" data-info="Planet Jupiter adalah planet terbesar di tata surya dengan diameter 139.820 km. Memiliki Bintik Merah Raksasa yang merupakan badai berusia ratusan tahun." data-image="jupiter">
+                    <img src="https://nineplanets.org/wp-content/uploads/2019/12/Hubble_Captures_Vivid_Auroras_in_Jupiters_Atmosphere-2048x2041.jpg" alt="Jupiter">
+                    <span class="object-name">Jupiter</span>
+                </div>
+            </div>
+        </div>
+        <div class="object-info" id="objectInfo">
+            <div class="info-content">
+                <h3 id="objectTitle">Pilih Objek Langit</h3>
+                <p id="objectDescription">Klik pada salah satu objek di atas untuk melihat informasi detail</p>
+                <div class="object-details" id="objectDetails"></div>
+            </div>
+        </div>
+    </div>
+</section>
+    <!-- News Section -->
+    <section id="news">
+        <h2 class="section-title">Berita Astronomi Terkini</h2>
+        <div class="news-grid">
+            <div class="news-card">
+                <div class="newes-imag">Gambar Teleskop James Webb</div>
+                <div class="news-content">
+                    <h3>Penemuan Exoplanet Baru</h3>
+                    <p>Teleskop James Webb menemukan exoplanet dengan potensi tanda-tanda kehidupan.</p>
+                </div>
+            </div>
+            <div class="news-card">
+                <div class="news-image">Gambar Gerhana Matahari</div>
+                <div class="news-content">
+                    <h3>Gerhana Matahari Total 2024</h3>
+                    <p>Persiapan untuk menyaksikan gerhana matahari total yang akan melintasi Amerika Utara.</p>
+                </div>
+            </div>
+            <div class="news-card">
+                <div class="news-image">Gambar Mars Rover</div>
+                <div class="news-content">
+                    <h3>Misi Artemis ke Bulan</h3>
+                    <p>NASA mempersiapkan misi berawak kembali ke Bulan dalam program Artemis.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="about">
+        <div class="footer-content">
+            <div class="logo">AstroExplorer</div>
+            <p>Website edukasi astronomi untuk semua usia</p>
+            <ul class="footer-links">
+                <li><a href="#home">Beranda</a></li>
+                <li><a href="#planets">Planet</a></li>
+                <li><a href="#telescope">Teleskop</a></li>
+                <li><a href="#news">Berita</a></li>
+                <li><a href="#about">Tentang</a></li>
+            </ul>
+            <div class="copyright">
+                &copy; 2023 AstroExplorer. Semua hak dilindungi.
+            </div>
+        </div>
+    </footer>
+
+    <script src="astronomi.js"></script>
+</body>
+</html>
